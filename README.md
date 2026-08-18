@@ -164,9 +164,9 @@ The broader research investigated whether changes in online discourse could prov
 
 Related work contributed to:
 
-> **A Lightweight Narrative-Analytics Framework for Early Outbreak Detection: Integrating Social-Media Signals and Time-Series Methods in a Yearlong Measles Case Study**
+> **A Lightweight Narrative-Analytics Framework for Early Outbreak Detection: Evidence from a Yearlong Measles Case Study**
 
-presented at the 10th International Conference on Medical and Health Informatics (ICMHI 2026).
+Accepted for publication in the Proceedings of the 2026 International Conference on Medical and Health Informatics (ICMHI 2026); currently in press.
 
 ## Notes
 

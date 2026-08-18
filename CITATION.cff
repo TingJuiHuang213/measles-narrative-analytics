@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, please cite the related ICMHI 2026 paper."
+title: "Measles Narrative Analytics"
+type: software
+authors:
+  - family-names: "Huang"
+    given-names: "Ting-Jui"
+repository-code: "https://github.com/TingJuiHuang213/measles-narrative-analytics"
+abstract: "Data collection, preprocessing, and narrative analytics workflow for studying social-media signals related to measles surveillance."
+keywords:
+  - measles
+  - public health
+  - social media
+  - narrative analytics
+  - epidemiological surveillance
