@@ -1,0 +1,9 @@
+x,y,n,pearson,spearman,first_difference_pearson,x_peak_week,y_peak_week,peak_lead_weeks,pearson_excluding_nov15
+literal_measles_posts,gt_us,14,0.887865,0.761277,0.789397,2026-11-15,2026-11-15,0,0.668854
+literal_measles_posts,cdc_us_cases,14,0.570229,0.415385,0.362286,2026-11-15,2026-11-29,2,0.431880
+api_posts,gt_us,14,0.884985,0.734874,0.795401,2026-11-15,2026-11-15,0,0.656068
+api_posts,cdc_us_cases,14,0.553697,0.380220,0.345284,2026-11-15,2026-11-29,2,0.400484
+literal_unique_exact_text_week,gt_us,14,0.888694,0.761277,0.787305,2026-11-15,2026-11-15,0,0.673516
+literal_unique_exact_text_week,cdc_us_cases,14,0.571636,0.415385,0.364040,2026-11-15,2026-11-29,2,0.433199
+gt_us,cdc_us_cases,14,0.492914,0.325633,0.236574,2026-11-15,2026-11-29,2,0.280139
+pa_mention_posts,gt_pa,14,0.851046,0.910892,0.700013,2026-09-13,2026-09-13,0,0.876944

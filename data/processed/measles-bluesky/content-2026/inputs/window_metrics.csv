@@ -1,0 +1,7 @@
+window,api_posts,literal_posts,distinct_exact_texts,repeated_exact_text_excess,replies,quote_embeds,linked_posts,distinct_accounts,posts_missing_account,top10_account_posts,elimination_status,mortality,politics_policy,pregnancy_newborn,vaccination,pennsylvania,WSJ_report,CNN_report,Reuters_investigation,AP_congenital,PAHO_release,CDC_statement,PA_DOH_sep15,WGAL_sep13
+Nov 11-13,2115,1610,1549,61,517,167,731,1211,0,154,311,235,304,19,434,58,0,0,0,0,0,0,0,0
+Nov 14,2424,1750,1633,117,552,235,747,1429,0,94,623,239,408,17,357,51,33,53,0,0,0,0,0,0
+Nov 15-16,2470,1895,1830,65,610,220,820,1534,0,94,496,263,451,89,412,40,4,12,0,8,0,0,0,0
+Nov 17-18,7937,5922,5432,490,1613,514,2855,4262,0,279,1901,556,1497,447,1285,80,1,2,74,62,3,9,0,0
+Nov 19-21,3645,2880,2760,120,906,286,1277,2158,0,145,493,530,665,108,697,99,0,2,7,1,0,1,0,0
+Sep 13-19 PA mention,1314,1267,1171,96,116,50,892,813,0,145,4,928,294,11,190,1267,0,0,0,0,0,0,10,2

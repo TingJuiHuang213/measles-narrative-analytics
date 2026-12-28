@@ -1,0 +1,9 @@
+cluster,exploratory_name,qualification
+C1,Elimination status and loss,Distinct event-related vocabulary not verification of official timing
+C2,RFK / vaccine policy and deaths,Political and mortality themes overlap with C5
+C3,Cases deaths and local outbreak reporting,Includes Pennsylvania and other US locations not geolocation
+C4,Children parental vaccination and reactions,No inference of actual parent status
+C5,Political leaders and institutional responsibility,Content association not causal evidence
+C6,Vaccine public health and disease risk,Education or commentary not clinical fact checking
+C7,MMR vaccination and immunity discussion,Includes personal language but not proof of first-person experience
+C8,Diffuse general discussion,Large residual heterogeneous cluster not a coherent semantic category

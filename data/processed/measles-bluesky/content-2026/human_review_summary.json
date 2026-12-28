@@ -1,0 +1,18 @@
+{
+  "n_ai_pilot": 64,
+  "n_human_reviewed": 20,
+  "n_unreviewed": 44,
+  "strata": {
+    "Nov11-13": 8,
+    "Nov14": 4,
+    "PA": 8
+  },
+  "n_ai_uncertain_in_reviewed": 5,
+  "n_human_uncertain": 0,
+  "ai_human_exact_matches": 10,
+  "ai_human_exact_rate": 0.5,
+  "ai_human_mean_jaccard": 0.7858333333333334,
+  "cue_human_exact_matches": 3,
+  "cue_human_exact_rate": 0.15,
+  "scope": "Partial review of first 20 original pilot samples, not representative; one human reviewer, no adjudication or gold standard."
+}

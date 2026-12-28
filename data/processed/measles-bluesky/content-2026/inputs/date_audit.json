@@ -1,0 +1,16 @@
+{
+  "records": 80802,
+  "duplicate_uri": 0,
+  "out_of_range_created": 1,
+  "dates_log_vs_created_mismatch": 22,
+  "dates_log_vs_indexed_mismatch": 83,
+  "absolute_count_difference_log_created_sum": 23,
+  "inferred_records_different_creation_date": 14,
+  "inferred_day_offsets": {
+    "1": 13,
+    "-4814": 1
+  },
+  "inferred_mismatches_where_indexed_day_equals_log_day": 8,
+  "inference_caveat": "Window attribution is inferred from file append order and log addition counts, not explicit per-record query metadata. sortAt is not present. This is not proof of the search server's timestamp.",
+  "weekly_assignment": "Unchanged: UTC record.createdAt, Sunday starts, out-of-range record excluded."
+}

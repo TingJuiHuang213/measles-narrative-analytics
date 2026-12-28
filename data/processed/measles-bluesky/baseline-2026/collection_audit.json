@@ -1,0 +1,17 @@
+{
+  "api_posts": 80801,
+  "completed_days": 112,
+  "expected_days": 112,
+  "jsonl_rows": 80802,
+  "literal_english_tagged": 53611,
+  "literal_measles_posts": 63638,
+  "literal_replies": 22122,
+  "literal_unique_exact_text_week": 60007,
+  "log_noncompleted_attempts": 1,
+  "log_rows": 113,
+  "log_unique_posts_added": 80802,
+  "log_vs_created_day_mismatches": 22,
+  "outside_created_window": 1,
+  "pa_mention_posts": 5515,
+  "unique_uris": 80802
+}
