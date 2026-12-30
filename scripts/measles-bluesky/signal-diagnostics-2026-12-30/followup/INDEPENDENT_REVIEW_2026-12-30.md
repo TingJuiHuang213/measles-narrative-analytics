@@ -1,0 +1,7 @@
+# Independent narrative validation — 2026-12-30
+
+The collaborator completed all 16 human decisions through the private form, with the prior AI labels frozen. The codebook and four diagnostic strata were retained unchanged. All 16 IDs matched; no labels were imputed. The earlier pilot had 20 of 64 human decisions, 10 exact matches and mean Jaccard 0.7858. The new separate sample has 8/16 exact matches (50%) and mean Jaccard 0.775. Eight AI and zero human uncertainty flags were recorded. The AI assigned 41 labels and the human 34, with 32 overlapping assignments. No E/Q/O positives were observed by either reviewer, so their positive agreement is undefined. The older and newer outcomes are reported separately; 36 human-reviewed records in total does not mean the prior 44 unreviewed records were validated. No gold standard, representative sampling, accuracy or prospective warning claim. 
+
+Aggregate counts only are published here; the submitted human CSV, per-post comparison and source text remain in the private research package. Reproduce locally with the frozen AI CSV and independent human CSV supplied by the investigator: `python score_independent_review.py inputs/dec30_human_labels.csv`, then `python make_review_audit.py`. The independent arithmetic cross-check and all seven existing tests passed. The script writes a PRIVATE per-post comparison to local results; do not commit that file or private inputs.
+
+Measles II Reddit remains unfilled pending authorization/data acquisition.
