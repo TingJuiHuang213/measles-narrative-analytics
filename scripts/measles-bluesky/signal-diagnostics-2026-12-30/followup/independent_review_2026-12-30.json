@@ -1,0 +1,77 @@
+{
+  "n_ai": 16,
+  "n_independent_human": 16,
+  "n_unreviewed": 0,
+  "exact_matches": 8,
+  "exact_rate": 0.5,
+  "mean_jaccard": 0.775,
+  "ai_uncertain": 8,
+  "human_uncertain": 0,
+  "by_code": {
+    "E": {
+      "both": 0,
+      "ai_only": 0,
+      "human_only": 0,
+      "neither": 16,
+      "agreement": 1.0,
+      "positive_agreement": null
+    },
+    "I": {
+      "both": 1,
+      "ai_only": 3,
+      "human_only": 0,
+      "neither": 12,
+      "agreement": 0.8125,
+      "positive_agreement": 0.4
+    },
+    "O": {
+      "both": 0,
+      "ai_only": 0,
+      "human_only": 0,
+      "neither": 16,
+      "agreement": 1.0,
+      "positive_agreement": null
+    },
+    "P": {
+      "both": 9,
+      "ai_only": 1,
+      "human_only": 2,
+      "neither": 4,
+      "agreement": 0.8125,
+      "positive_agreement": 0.8571428571428571
+    },
+    "Q": {
+      "both": 0,
+      "ai_only": 0,
+      "human_only": 0,
+      "neither": 16,
+      "agreement": 1.0,
+      "positive_agreement": null
+    },
+    "R": {
+      "both": 9,
+      "ai_only": 3,
+      "human_only": 0,
+      "neither": 4,
+      "agreement": 0.8125,
+      "positive_agreement": 0.8571428571428571
+    },
+    "S": {
+      "both": 7,
+      "ai_only": 1,
+      "human_only": 0,
+      "neither": 8,
+      "agreement": 0.9375,
+      "positive_agreement": 0.9333333333333333
+    },
+    "U": {
+      "both": 6,
+      "ai_only": 1,
+      "human_only": 0,
+      "neither": 9,
+      "agreement": 0.9375,
+      "positive_agreement": 0.9230769230769231
+    }
+  },
+  "limitation": "Agreement, not accuracy; diagnostic sample and single human reviewer. Unreviewed rows excluded."
+}
